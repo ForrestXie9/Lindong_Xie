@@ -58,6 +58,9 @@ For more information, please visit my [ORCID](https://orcid.org/0009-0004-2497-2
 #</div>
 #</div> -->
 - [**L. Xie**, et al. "Discovering Programmatic Policies from Reinforcement Learning-Based Traffic Signal Controllers." NIPS, 2026.](https://arxiv.org/pdf/2611.19951)
+
+- [D. Yin, **L. Xie**, et al. DeCo: Decoupled Traffic State Modeling with
+Cross-Variable Coordination. *arXiv preprint arXiv:2611.28685*, 2026.](https://arxiv.org/pdf/2611.28685)
   
 
 - [Y. Zhang, **L. Xie**, et al. LLM-Enhanced Multi-Agent Reinforcement Learning for Unified Electric Vehicles-Charging Station-Grid Optimization in Public Charging Systems [J]. *arXiv preprint arXiv:2609.13805*, 2026.](https://arxiv.org/abs/2609.13805)
