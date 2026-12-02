@@ -24,8 +24,6 @@ I am **Xie Lindong**, a PhD candidate at **The Hong Kong Polytechnic University 
 
 My research focuses on **LLM agent-driven automated algorithm design and knowledge discovery**, with applications in **intelligent transportation systems** and **power systems**. I am always open to research collaborations and academic discussions. Feel free to reach out if you share similar interests!
 
-For more information, please visit my [ORCID](https://orcid.org/0009-0004-2497-2338) and [GitHub](https://github.com/ForrestXie9).
-
 
 # 🔥 News
 {: #news }
