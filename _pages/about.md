@@ -20,11 +20,20 @@ redirect_from:
 
 Hello everyone, welcome to my personal homepage!
 
-I am **Xie Lindong**, a PhD candidate at **The Hong Kong Polytechnic University (PolyU)**, under the supervision of **Professor Edward Chung**. During my PhD studies, I was a visiting research student at **The University of New South Wales (UNSW)**, working with **Professor Flora Salim**. Before joining PolyU, I received my Master's degree from the **Southern University of Science and Technology (SUSTech)**, where I was supervised by **Dr. Zhenkun Wang** and **Dr. Genghui Li**.
+I am **Xie Lindong**, a PhD candidate at **The Hong Kong Polytechnic University (PolyU)**,
+under the supervision of [**Professor Edward Chung**](https://www.polyu.edu.hk/ise/people/academic-staff/edward-chung/).
+During my PhD studies, I was a visiting research student at
+**The University of New South Wales (UNSW)**, working with
+[**Professor Flora Salim**](https://florasalim.com/).
+Before joining PolyU, I received my Master's degree from the
+**Southern University of Science and Technology (SUSTech)**, where I was supervised by
+[**Dr. Zhenkun Wang**](https://zhenkunwang.github.io/) and
+[**Dr. Genghui Li**](https://genghuili.github.io/).
 
-My research focuses on **LLM agent-driven automated algorithm design and knowledge discovery**, with applications in **intelligent transportation systems** and **power systems**. I am always open to research collaborations and academic discussions. Feel free to reach out if you share similar interests!
-
-
+My research focuses on **LLM agent-driven automated algorithm design and knowledge discovery**,
+with applications in **intelligent transportation systems** and **power systems**.
+I am always open to research collaborations and academic discussions.
+Feel free to reach out if you share similar interests!
 # 🔥 News
 {: #news }
 - *2026.11*:&nbsp;🎉🎉 One paper is accepted by TITS.
